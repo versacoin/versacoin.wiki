@@ -1,4 +1,4 @@
-### Welcome to [VersaCoin](https://www.versacoin.org)...Built for eCommerce
+### Welcome to [VersaCoin&#8482;](https://www.versacoin.org)...Built for eCommerce
 
 ***
 
