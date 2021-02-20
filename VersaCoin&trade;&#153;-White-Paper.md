@@ -1,4 +1,4 @@
-## The cryptocurrency built for commerce
+## The future of eCommerce
 ***
 ![](https://www.versacoin.org/wp-content/uploads/2021/01/VC_img003.jpg)
 ***
@@ -7,7 +7,7 @@
 
 ## FORWARD 
 
-Why VersaCoin&trade;&#153;?  Why another cryptocurrency?  These are valid questions.  VersaCoin came about because at the present time, there is no real-world adoption of crypto in commerce.  Sure, people are using it in small areas of commerce and private transactions. They are trading it.  They are holding it hoping for its value to increase.  But it has not been adopted as a mainstream method of payment.  That is about to change. 
+Why VersaCoin&trade;&#153;?  Why another cryptocurrency?  These are valid questions.  VersaCoin&trade;&#153; came about because at the present time, there is no real-world adoption of crypto in commerce.  Sure, people are using it in small areas of commerce and private transactions. They are trading it.  They are holding it hoping for its value to increase.  But it has not been adopted as a mainstream method of payment.  That is about to change. 
 ***
 ## TABLE OF CONTENTS 
 ***
@@ -59,7 +59,7 @@ Take a mobile phone, for instance.  The engineering and technology packed into t
 
 Let’s think of gold for a moment.  It has been utilized for centuries as a store of wealth and a method of payment for goods and services (we’ll save the discussion of fiat currency for a different time).  Gold is an element found on earth and it is scarce when compared to other metals such as copper, iron or silver.  It is generally mined, which is a process that is widely understood and physically occurs.  In the case of gold, dig in the earth, sift and separate out rocks and soil and hopefully there will be shiny specks or nuggets.  It is a game of chance as there is never a given that gold will be found. 
 
-So how on earth can one “mine” a VersaCoin?  Mentioned above, part of the VersaCoin client has a function which enables one to mine for coins.  Every block contains brand-new coins that have never been used.  This is how they are created and make their way out into the world.  The quantity of those coins is determined by the coin rules, but the block will also contain the fees that are attached to each transaction within that block. 
+So how on earth can one “mine” a VersaCoin&trade;&#153;?  Mentioned above, part of the VersaCoin&trade;&#153; client has a function which enables one to mine for coins.  Every block contains brand-new coins that have never been used.  This is how they are created and make their way out into the world.  The quantity of those coins is determined by the coin rules, but the block will also contain the fees that are attached to each transaction within that block. 
 
 The process of mining is therefore twofold.  It brings new coins into existence AND it validates the transactions that occur between two parties. 
 
@@ -76,12 +76,12 @@ The Bitcoin developers knew that there were going to be certain obstacles which 
 
 Whatever the case, these changes added complexity and features that may not even be necessary in real world commerce.  After all, who wants to get to the checkout at their favorite coffee shop and have to wait 10, 20, or maybe even 30 MINUTES for their transaction to go through?  Anything more than a second or two for a transaction to be approved and it’s too long. 
 
-Commerce is the goal of the VersaCoin dev team.  Fast, effective commerce. 
+Commerce is the goal of the VersaCoin&trade;&#153; dev team.  Fast, effective commerce. 
 
 
 ## ADOPTION 
 
-VersaCoin has been designed so that it is readily available, secure and fast.   
+VersaCoin&trade;&#153; has been designed so that it is readily available, secure and fast.   
 
 One may hold gold or silver as a store of wealth, but the last thing they would think of is trying to pay at a register or restaurant using a precious metal.  In reality, Bitcoin is very similar when it comes to using it in daily commerce. 
 
@@ -91,7 +91,7 @@ Bitcoin had become too big for the underlying coin structure. As the number of t
 
 RBF allows a sender to "recall" their initial transaction and increase the fees in order to entice the miners to select it for a block for confirmation.  Think of it like trying to outbid someone in an auction.  But there is a possibility that during this process the transaction can be altered or the receiver address changed to one that the originator owns, to the detriment of the receiver.  With RBF, the only way to ensure fraud hasn’t occurred is for the receiver to wait for a few confirmations of the block containing the transaction before releasing the goods or providing the service. 
 
-Today's Bitcoin, with Segwit, is only capable of handling approximately 600,000 transactions per day.  That equates to about 7 transactions per second.  VersaCoin is lightyears ahead of that, capable of 1,120 transactions per second.  That is 160 times the capacity of the Bitcoin network and a blockchain that contains ALL transaction data.  In comparison, the Visa averages 1,700 transactions per second. That puts VersaCoin in a very comfortable position immediately regarding capacity and there is room to expand the network and transaction capability as time passes and the need arises. 
+Today's Bitcoin, with Segwit, is only capable of handling approximately 600,000 transactions per day.  That equates to about 7 transactions per second.  VersaCoin&trade;&#153; is lightyears ahead of that, capable of 1,120 transactions per second.  That is 160 times the capacity of the Bitcoin network and a blockchain that contains ALL transaction data.  In comparison, the Visa averages 1,700 transactions per second. That puts VersaCoin&trade;&#153; in a very comfortable position immediately regarding capacity and there is room to expand the network and transaction capability as time passes and the need arises. 
 
 
 ## DECENTRALIZATION 
@@ -105,7 +105,7 @@ A better term and concept may be “self-governing” where the community and th
 
 ## TECHNOLOGY 
 
-VersaCoin is a fork of the Bitcoin version 0.17 codebase without two main elements that are not needed, by design.  Segwit and Lightning Network.  Those two features were Bitcoin’s feeble attempt to scale their network.  VersaCoin has been built to be fast and with ample capacity from day one. With massive 32MB blocks and block intervals of every two minutes, it has more than 160 times the capacity of Bitcoin’s “on-chain” network. That's a staggering 1,120 transactions per second vs Bitcoin's 7 transactions per second. 
+VersaCoin&trade;&#153; is a fork of the Bitcoin version 0.17 codebase without two main elements that are not needed, by design.  Segwit and Lightning Network.  Those two features were Bitcoin’s feeble attempt to scale their network.  VersaCoin&trade;&#153; has been built to be fast and with ample capacity from day one. With massive 32MB blocks and block intervals of every two minutes, it has more than 160 times the capacity of Bitcoin’s “on-chain” network. That's a staggering 1,120 transactions per second vs Bitcoin's 7 transactions per second. 
 
 Additionally, the hashing algorithm has been changed from SHA-256 to Scrypt. 
 
@@ -115,7 +115,7 @@ A cryptocurrency network protocol will always agree to follow the longest chain.
 
 Nefarious parties figured out a way to build a chain on the side containing fictitious transactions, and by controlling more than 51% of the mining network, insert it into the blockchain.  By design, the rest of the network follows the longest chain, but there is not a matching parallel chain alongside the fraudulent one.  While this is occurring, the network is validating transactions that were not legitimate and when the network eventually determines this, it reverts back to the true chain.  However, the damage is already done.  Parties who accepted coins during that time for goods or services find that they really did not receive any of the coins.  They've been robbed.  
 
-A brilliant programmer discovered a way to effectively eliminate this flaw.  It is called Advanced Checkpoint Protection (ACP) and it very eloquently prevents chains from being built on the side.  VersaCoin has ACP built into it.  ACP creates checkpoints (markers) every x number of blocks.  Every node running on the network knows of them and is looking for them.  As such, a villainous party's sidechain will not contain the authorized markers and the network will reject it before any damage can be done. 
+A brilliant programmer discovered a way to effectively eliminate this flaw.  It is called Advanced Checkpoint Protection (ACP) and it very eloquently prevents chains from being built on the side.  VersaCoin&trade;&#153; has ACP built into it.  ACP creates checkpoints (markers) every x number of blocks.  Every node running on the network knows of them and is looking for them.  As such, a villainous party's sidechain will not contain the authorized markers and the network will reject it before any damage can be done. 
 
 
 ## COIN FEATURES 
