@@ -7,7 +7,7 @@
 
 ## FORWARD 
 
-Why VersaCoin:tm:?  Why another cryptocurrency?  These are valid questions.  VersaCoin came about because at the present time, there is no real-world adoption of crypto in commerce.  Sure, people are using it in small areas of commerce and private transactions. They are trading it.  They are holding it hoping for its value to increase.  But it has not been adopted as a mainstream method of payment.  That is about to change. 
+Why VersaCoin&trade;&#153;?  Why another cryptocurrency?  These are valid questions.  VersaCoin came about because at the present time, there is no real-world adoption of crypto in commerce.  Sure, people are using it in small areas of commerce and private transactions. They are trading it.  They are holding it hoping for its value to increase.  But it has not been adopted as a mainstream method of payment.  That is about to change. 
 ***
 ## TABLE OF CONTENTS 
 ***
