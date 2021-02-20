@@ -136,4 +136,68 @@ Instant (0-conf) transactions
 
 ## WHAT'S AHEAD
 
+Like any technology, VersaCoin&trade; needs to innovate with the times. 
+
+Commerce and community are the core principles driving VersaCoin.  To meet the needs of a global community requires a payment system that is fast, safe and secure.  People should have a choice as to what they are willing to accept in commerce, public and private. 
+
+Privacy is becoming a major concern these days and while VersaCoin&trade; presently affords a level of privacy there is room for improvement.  In the future, a feature will be added to give the user complete peace of mind that their transactions, public or private, will remain private and untraceable. 
+
+An element of Proof of Work mining is that as the network grows, so does the demand for energy on a global scale.  It is desirable for the network to grow, as this results in a more robust and secure coin, but at what cost?  The original vision of Satoshi Nakamoto was “One CPU, one vote”.  The idea being that everyday people could run a node and mine the coin.  Millions of people all possessing the public ledger.  True decentralization. 
+
+However, as the value of a Bitcoin began to rise so did the desire to increase one’s mining hash power to find more blocks.  Jump to today and there are thousands of mining pools and massive mining farms each consuming tremendous amounts of electricity to mine Bitcoin.  This paradigm shift in mining resulted in the individual “solo miner” becoming obsolete.  Imagine being at a gold mine, surrounded by heavy machinery, and you show up with a spoon.  Not very effective. 
+
+There is a better way though.  VersaCoin&trade; will implement a unique “Environment-Friendly” system where the network can grow the way it was intended.  Where anyone with a laptop or desktop can mine in the background and have an equal chance of finding a VersaCoin block as to one running expensive, high power mining rigs. 
+
+Having the ability to conduct transactions at a crypto ATM or using your VersaCoin at a Point of Sale (PoS) terminal is where we are heading. 
+
+Rounding out the list is Near Field Communications (NFC).  The avid crypto user is all too familiar with QR codes and long cryptic addresses.  But simple is easier.  NFC will allow a VersaCoin user to simply hold their Smartphone containing their crypto wallet close to a PoS terminal or ATM and authorize the transaction.  No more scanning QR codes as the sole means of sending or receiving 
+
 ## KEY TERMS 
+
+* Algorithm (cryptographic) – A set of well-defined but complex mathematical instructions used to encrypt or decrypt data. 
+
+* Bitcoin – The first cryptocurrency created by a group led by Satoshi Nakamoto and introduced on January 3, 2009. 
+
+* Bitcoin Cash – The new cryptocurrency formed after the hard fork of the Bitcoin protocol which took place on August 01, 2017. 
+
+* Bitcoin SV – The new crypto currency formed after the hard fork of the Bitcoin Cash protocol which took place on November 15, 2018. 
+
+* Block – a “file” of a pre-determined size which contains transaction data. 
+
+* Blockchain – A string of blocks which contain all past transaction data and will contain all future transactions as new blocks are “found”. 
+
+* Confirmation – Each block found contains information derived from previously validated blocks.  The network, through consensus, ensures that the hash from previous blocks has not been altered, confirming the validity of the blockchain and the transactions contained within. 
+
+* Consensus – A majority agreement amongst the network of users. 
+
+* Crypto Currency – A digital form of currency which can be used in commerce and as a store of value. 
+
+* Decentralization – A system which does not rely upon a central figure, authority or governing body. 
+
+* Difficulty – A calculated factor which accounts for the amount of computing power on the network so as to generate a hash that will statistically require the allotted time to find a new block. 
+
+* Fiat Money – Government-issued currency that is not backed by a physical commodity, such as gold or silver, but rather by the government that issued it. 
+
+* Fork – The act of modifying the coin’s rules which is accepted by a consensus of the network and the blockchain will continue as a singular entity. 
+
+* Hard Fork – The act of creating a new cryptocurrency from an existing one, with the new project defining new coin rules and creating a new blockchain.  After a hard fork one will possess equal quantities of coins from the old and the new project. 
+
+* Hash (function) – A complex mathematical algorithm which can take an arbitrary binary string and generate a unique string of a predetermined length.  This is known as ‘hashing the data”.  Any change to the input string will generate a different output string vastly different from the first.  Also, it is singular in that one can never take a resultant output string and derive the input string. 
+
+* Near Field Communications (NFC) – A set of communication protocols which allows two electronic devises to transmit bidirectionally up to a distance of 4 cm (1 ½ in). 
+
+* Peer-to-Peer (P2P) - The exchange or sharing of information, data, or assets between parties without the involvement of a central authority. 
+
+* Permissionless – No permission is required to become part of the blockchain network and contribute to its upkeep.  In essence, its public. 
+
+* Proof of Work (PoW) – A scheme where a piece of data (block) is difficult to create (mine) but easy for others to verify (consensus).  Miners expend resources to create the block and as such, the network accepts those blocks as valid.  Any attempt at trying to change previous blocks becomes economically impractical and more costly the more blocks one would tamper with. 
+
+* Protocol – Describes how algorithms will be used to secure data, the details of data structures and representations and how programs will utilize the protocol. 
+
+* Satoshi Nakamoto – The pseudonym of the person, or persons responsible for creating the original Bitcoin.  To date, the true identity is still a mystery. 
+
+* Trustless – A system where the parties involved are not required to know or trust each other for it to function. 
+
+* Validation – A process where miners, running a special version of the coin’s application program, are conducting a mathematical operation to verify that the block about to be added to the chain is genuine and accepted by all on the network.  Therefore, all transactions contained within the block are valid. 
+
+* Zero Conf (0-conf) – A feature where a transaction is immediately broadcast to the network but has not received any confirmations yet.  This allows a receiver to be assured that the coins will make it into a block without the fear of them being retracted or redirected by the originator. 
