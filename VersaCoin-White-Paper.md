@@ -120,19 +120,21 @@ A brilliant programmer discovered a way to effectively eliminate this flaw.  It 
 
 ## COIN FEATURES 
 
-Scrypt hashing algorithm 
+* Scrypt hashing algorithm 
 
-Proof of Work (PoW) scheme 
+* Proof of Work (PoW) scheme 
 
-Advanced Checkpoint Protection (ACP) 
+* Advanced Checkpoint Protection (ACP) 
 
-32 MB block size 
+* 32 MB block size 
 
-2 minute block time 
+* 2 minute block time 
 
-Difficulty retarget every block 
+* Difficulty retarget every block
+ 
+* Dark Gravity Wave (DGW) difficulty adjustment algorithm
 
-Instant (0-conf) transactions 
+* Instant (0-conf) transactions 
 
 ## WHAT'S AHEAD 
 
