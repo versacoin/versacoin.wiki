@@ -118,7 +118,7 @@ Nefarious parties figured out a way to build a chain on the side containing fict
 A brilliant programmer discovered a way to effectively eliminate this flaw.  It is called Advanced Checkpoint Protection (ACP) and it very eloquently prevents chains from being built on the side.  VersaCoin&trade; has ACP built into it.  ACP creates checkpoints (markers) every x number of blocks.  Every node running on the network knows of them and is looking for them.  As such, a villainous party's sidechain will not contain the authorized markers and the network will reject it before any damage can be done. 
 
 
-## COIN FEATURES
+## COIN FEATURES 
 
 Scrypt hashing algorithm 
 
@@ -134,7 +134,7 @@ Difficulty retarget every block
 
 Instant (0-conf) transactions 
 
-## WHAT'S AHEAD
+## WHAT'S AHEAD 
 
 Like any technology, VersaCoin&trade; needs to innovate with the times. 
 
@@ -151,6 +151,7 @@ There is a better way though.  VersaCoin&trade; will implement a unique “Envir
 Having the ability to conduct transactions at a crypto ATM or using your VersaCoin at a Point of Sale (PoS) terminal is where we are heading. 
 
 Rounding out the list is Near Field Communications (NFC).  The avid crypto user is all too familiar with QR codes and long cryptic addresses.  But simple is easier.  NFC will allow a VersaCoin user to simply hold their Smartphone containing their crypto wallet close to a PoS terminal or ATM and authorize the transaction.  No more scanning QR codes as the sole means of sending or receiving 
+
 
 ## KEY TERMS 
 
