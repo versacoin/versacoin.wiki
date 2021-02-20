@@ -118,7 +118,7 @@ Nefarious parties figured out a way to build a chain on the side containing fict
 A brilliant programmer discovered a way to effectively eliminate this flaw.  It is called Advanced Checkpoint Protection (ACP) and it very eloquently prevents chains from being built on the side.  VersaCoin&trade; has ACP built into it.  ACP creates checkpoints (markers) every x number of blocks.  Every node running on the network knows of them and is looking for them.  As such, a villainous party's sidechain will not contain the authorized markers and the network will reject it before any damage can be done. 
 
 
-## COIN FEATURES 
+## COIN FEATURES
 
 Scrypt hashing algorithm 
 
@@ -133,4 +133,7 @@ Advanced Checkpoint Protection (ACP)
 Difficulty retarget every block 
 
 Instant (0-conf) transactions 
- 
+
+## WHAT'S AHEAD
+
+## KEY TERMS 
