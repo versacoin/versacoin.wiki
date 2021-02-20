@@ -18,9 +18,9 @@ Why VersaCoin&trade;?  Why another cryptocurrency?  These are valid questions.  
 * [Adoption](#Adoption)
 * [Decentralization](#Decentralization)
 * [Technology](#Technology)
-* [Coin Features](#Coin_Features)
-* [What’s Ahead](#What’s_Ahead)
-* [Key Terms](#Key_Terms)
+* [Coin Features](#Coin-Features)
+* [What’s Ahead](#Whats-Ahead)
+* [Key Terms](#Key-Terms)
 
 ***
 ## INTRODUCTION 
