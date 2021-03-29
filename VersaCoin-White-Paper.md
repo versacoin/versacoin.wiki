@@ -136,6 +136,7 @@ A brilliant programmer discovered a way to effectively eliminate this flaw.  It 
 
 * Instant (0-conf) transactions 
 
+![Chart](https://www.versacoin.org/wp-content/uploads/2021/03/Screen-Shot-2021-03-28-at-10.49.37-PM.png)
 ## WHAT'S AHEAD 
 
 Like any technology, VersaCoin&trade; needs to innovate with the times. 
