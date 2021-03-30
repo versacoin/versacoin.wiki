@@ -126,6 +126,8 @@ A brilliant programmer discovered a way to effectively eliminate this flaw.  It 
 
 * Advanced Checkpoint Protection (ACP) 
 
+* 88 Million total supply 
+
 * 32 MB block size 
 
 * 2 minute block time 
