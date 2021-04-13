@@ -91,12 +91,12 @@ Bitcoin had become too big for the underlying coin structure. As the number of t
 
 RBF allows a sender to "recall" their initial transaction and increase the fees in order to entice the miners to select it for a block for confirmation.  Think of it like trying to outbid someone in an auction.  But there is a possibility that during this process the transaction can be altered or the receiver address changed to one that the originator owns, to the detriment of the receiver.  With RBF, the only way to ensure fraud hasn’t occurred is for the receiver to wait for a few confirmations of the block containing the transaction before releasing the goods or providing the service. 
 
-Today's Bitcoin, with Segwit, is only capable of handling approximately 600,000 transactions per day.  That equates to about 7 transactions per second.  VersaCoin&trade; is lightyears ahead of that, capable of 1,120 transactions per second.  That is 160 times the capacity of the Bitcoin network and a blockchain that contains ALL transaction data.  In comparison, the Visa averages 1,700 transactions per second. That puts VersaCoin&trade; in a very comfortable position immediately regarding capacity and there is room to expand the network and transaction capability as time passes and the need arises. 
+Today's Bitcoin, with Segwit, is only capable of handling approximately 600,000 transactions per day.  That equates to about 7 transactions per second.  VersaCoin&trade; is lightyears ahead of that, capable of 1,120 transactions per second.  That is 160 times the capacity of the Bitcoin network and a blockchain that contains ALL transaction data.  In comparison, the Visa&trade; network averages 1,700 transactions per second. That puts VersaCoin&trade; in a very comfortable position immediately regarding capacity and there is room to expand the network and transaction capability as time passes and the need arises. 
 
 
 ## DECENTRALIZATION 
 
-Decentralization is a word that inevitably comes up when speaking of crypto coins.  After all, Bitcoin was born after the global crash of the world economies in 2008. Many blame the practices of the world banks for that collapse. Centralized banks are not putting the needs and interests of the people first.  They run in their own circles and serve themselves and their interests.  Fiat money has nothing but debt standing behind it and as more is "printed" the value of all the outstanding currency becomes even more devalued.  Inflation; the hidden tax we all are forced to pay 
+Decentralization is a word that inevitably comes up when speaking of crypto coins.  After all, Bitcoin was born after the global crash of the world economies in 2008. Many blame the practices of the world banks for that collapse. Centralized banks are not putting the needs and interests of the people first.  They run in their own circles and serve themselves and their interests.  Fiat money has nothing but debt standing behind it and as more is "printed" the value of all the outstanding currency becomes even more devalued.  Inflation: The hidden tax we all are forced to pay 
 
 Hence, a currency that would not be “centralized” was an attractive prospect.  But in the true sense of the word, decentralization may not completely be possible.  A small group will always be required to behave as a “custodian” but that is not necessarily a bad thing.  The rules of the coin itself will always ensure the interests of the coin holders are protected and the possibility of manipulation eliminated.  Consensus is the term used.  It is very powerful and its power grows as the coin's network grows.  
 
@@ -105,7 +105,7 @@ A better term and concept may be “self-governing” where the community and th
 
 ## TECHNOLOGY 
 
-VersaCoin&trade; is a fork of the Bitcoin version 0.17 codebase without two main elements that are not needed, by design.  Segwit and Lightning Network.  Those two features were Bitcoin’s feeble attempt to scale their network.  VersaCoin&trade; has been built to be fast and with ample capacity from day one. With massive 32MB blocks and block intervals of every two minutes, it has more than 160 times the capacity of Bitcoin’s “on-chain” network. That's a staggering 1,120 transactions per second vs Bitcoin's 7 transactions per second. 
+VersaCoin&trade; is a fork of the Bitcoin version 0.17 codebase without two main elements that are not needed, by design:  Segwit and Lightning Network.  Those two features were Bitcoin’s feeble attempt to scale their network.  VersaCoin&trade; has been built to be fast and with ample capacity from day one. With massive 32MB blocks and block intervals of every two minutes, it has more than 160 times the capacity of Bitcoin’s “on-chain” network. That's a staggering 1,120 transactions per second vs Bitcoin's 7 transactions per second. 
 
 Additionally, the hashing algorithm has been changed from SHA-256 to Scrypt. 
 
@@ -143,13 +143,13 @@ A brilliant programmer discovered a way to effectively eliminate this flaw.  It 
 
 Like any technology, VersaCoin&trade; needs to innovate with the times. 
 
-Commerce and community are the core principles driving VersaCoin.  To meet the needs of a global community requires a payment system that is fast, safe and secure.  People should have a choice as to what they are willing to accept in commerce, public and private. 
+Commerce and community are the core principles driving VersaCoin.  Meeting the needs of a global community requires a payment system that is fast, safe and secure.  People should have a choice as to what they are willing to accept in commerce, public and private. 
 
 Privacy is becoming a major concern these days and while VersaCoin&trade; presently affords a level of privacy there is room for improvement.  In the future, a feature will be added to give the user complete peace of mind that their transactions, public or private, will remain private and untraceable. 
 
 An element of Proof of Work mining is that as the network grows, so does the demand for energy on a global scale.  It is desirable for the network to grow, as this results in a more robust and secure coin, but at what cost?  The original vision of Satoshi Nakamoto was “One CPU, one vote”.  The idea being that everyday people could run a node and mine the coin.  Millions of people all possessing the public ledger.  True decentralization. 
 
-However, as the value of a Bitcoin began to rise so did the desire to increase one’s mining hash power to find more blocks.  Jump to today and there are thousands of mining pools and massive mining farms each consuming tremendous amounts of electricity to mine Bitcoin.  This paradigm shift in mining resulted in the individual “solo miner” becoming obsolete.  Imagine being at a gold mine, surrounded by heavy machinery, and you show up with a spoon.  Not very effective. 
+However, as the value of a Bitcoin began to rise so did the desire to increase one’s mining hash power to find more blocks.  Fast forward to today and there are thousands of mining pools and massive mining farms, all consuming tremendous amounts of electricity to mine Bitcoin.  This paradigm shift in mining resulted in the individual “solo miner” becoming obsolete.  Imagine being at a gold mine, surrounded by heavy machinery, and you show up with a spoon.  Not very effective. 
 
 There is a better way though.  VersaCoin&trade; will implement a unique “Environment-Friendly” system where the network can grow the way it was intended.  Where anyone with a laptop or desktop can mine in the background and have an equal chance of finding a VersaCoin block as to one running expensive, high power mining rigs. 
 
