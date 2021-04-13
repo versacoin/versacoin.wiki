@@ -59,7 +59,7 @@ Take a mobile phone, for instance.  The engineering and technology packed into t
 
 Let’s think of gold for a moment.  It has been utilized for centuries as a store of wealth and a method of payment for goods and services (we’ll save the discussion of fiat currency for a different time).  Gold is an element found on earth and it is scarce when compared to other metals such as copper, iron or silver.  It is generally mined, which is a process that is widely understood and physically occurs.  In the case of gold, one would dig in the earth, sift and separate out rocks and soil and hopefully there will be shiny specks or nuggets.  It is a game of chance as there is never a given that gold will be found. 
 
-So how on earth can one “mine” a VersaCoin&trade;?  Mentioned above, part of the VersaCoin&trade; client has a function which enables one to mine for coins.  Every block contains brand-new coins that have never been used.  This is how they are created and make their way out into the world.  The quantity of those coins is determined by the coin rules, but the block will also contain the fees that are attached to each transaction within that block. 
+So how on earth can one “mine” a VersaCoin&trade;?  As mentioned above, part of the VersaCoin&trade; client has a function which enables one to mine for coins.  Every block contains brand-new coins that have never been used.  This is how they are created and make their way out into the world.  The quantity of those coins is determined by the coin rules, but the block will also contain the fees that are attached to each transaction within that block. 
 
 The process of mining is therefore twofold.  It brings new coins into existence AND it validates the transactions that occur between two parties. 
 
@@ -70,7 +70,7 @@ Just as a lucky miner finds gold in the screen after sifting, the lucky block fi
 
 Discussed earlier, electronic devices today are extremely technical and packed with complex chips and circuits that we use every day in our lives. However, the designers of them also have another job.  Make all that technology simple for the end user to effectively use these devices and make the user's lives easier, not harder. 
 
-Crypto currency can be thought of in that way too.  The original designers formulated complex algorithms and mathematical equations to create an effective digital currency.  But to the end user, the only things that really matter are these.  Is it secure and is it easy to use? 
+Crypto currency can be thought of in that way too.  The original designers formulated complex algorithms and mathematical equations to create an effective digital currency.  But to the end user the only things that really matter are these: Is it secure and is it easy to use? 
 
 The Bitcoin developers knew that there were going to be certain obstacles which would need to be worked out as the coin’s user base grew.  But as that was the case, there were others along the way who felt that they could build a better coin.  Some under the guise of total anonymity, some to utilize more advanced computer hardware to mine blocks and some, just to create a coin specific to their own interests. 
 
